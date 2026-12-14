@@ -3,4 +3,4 @@
 - hoofdgerecht: stoofvlees
 - dessert: tiramisu
 - drank: water
-- prijs: 13 euro
+- prijs: 14 euro
